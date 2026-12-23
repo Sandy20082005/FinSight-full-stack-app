@@ -1,0 +1,19 @@
+[
+  {
+    "id": "c974a898-f753-434d-9555-ad1ddf62c47e",
+    "full_name": "Aarav Sharma (Demo)",
+    "email": "demo@finsight.app",
+    "password_hash": "scrypt:32768:8:1$Z5kB8uh4hKCVoVHv$0ffc1eb13bf089bc943fb78315a8347de3edd91339d25202dec3acdf9521974271952de86c7021bb5d31f1eabd4ff3bc86fcc9048d36142389b03191574495ba",
+    "currency": "INR",
+    "created_at": "2026-12-22T23:33:44.994113"
+  },
+  {
+    "id": "eafb8a46-38cb-4efc-868d-cec4d796986c",
+    "full_name": "Sandeep Patel",
+    "email": "sp2008200516@gmail.com",
+    "password_hash": "scrypt:32768:8:1$QUFVGUG6eavkn6RW$61be4ae9d57673129ce57b9aab14751bbae2676d7fa710d4f9f7d882544103da677eeb5ac5b551bdeb9b0f543d733dfc13bac5f2eb64ad8825994e43176586e5",
+    "currency": "INR",
+    "theme": "light",
+    "created_at": "2026-12-22T23:45:10.855759"
+  }
+]

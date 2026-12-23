@@ -1,0 +1,38 @@
+[
+  {
+    "id": "346c497a-e086-46c5-a2d3-3961f30f26fd",
+    "user_id": "c974a898-f753-434d-9555-ad1ddf62c47e",
+    "name": "Food & Dining Budget",
+    "category": "Food",
+    "limit": 13000.0,
+    "month": "2026-12",
+    "created_at": "2026-12-22T23:33:45.074858"
+  },
+  {
+    "id": "9d21eec8-17a5-4667-a62d-0c67aaade6f2",
+    "user_id": "c974a898-f753-434d-9555-ad1ddf62c47e",
+    "name": "Shopping Cap",
+    "category": "Shopping",
+    "limit": 7000.0,
+    "month": "2026-12",
+    "created_at": "2026-12-22T23:33:45.074858"
+  },
+  {
+    "id": "a295c06d-1b46-4019-9cd8-4b671611e410",
+    "user_id": "c974a898-f753-434d-9555-ad1ddf62c47e",
+    "name": "Commute & Fuel",
+    "category": "Transportation",
+    "limit": 5000.0,
+    "month": "2026-12",
+    "created_at": "2026-12-22T23:33:45.074858"
+  },
+  {
+    "id": "bbe702ff-dc53-46ab-bd44-a3f4950c7a6d",
+    "user_id": "c974a898-f753-434d-9555-ad1ddf62c47e",
+    "name": "Utilities & Bills",
+    "category": "Utilities",
+    "limit": 4500.0,
+    "month": "2026-12",
+    "created_at": "2026-12-22T23:33:45.074858"
+  }
+]

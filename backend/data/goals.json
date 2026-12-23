@@ -1,0 +1,32 @@
+[
+  {
+    "id": "09d2805c-257d-4ddf-b2db-3784c909300b",
+    "user_id": "c974a898-f753-434d-9555-ad1ddf62c47e",
+    "name": "Emergency Fund",
+    "target_amount": 150000.0,
+    "current_amount": 95000.0,
+    "target_date": "2027-06-30",
+    "notes": "6-month essential living reserve",
+    "created_at": "2026-12-22T23:33:45.074858"
+  },
+  {
+    "id": "bf1aece5-523b-4ae8-b9f6-c0ec2cabac71",
+    "user_id": "c974a898-f753-434d-9555-ad1ddf62c47e",
+    "name": "New Laptop Upgrade",
+    "target_amount": 80000.0,
+    "current_amount": 52000.0,
+    "target_date": "2027-03-15",
+    "notes": "Development workstation",
+    "created_at": "2026-12-22T23:33:45.074858"
+  },
+  {
+    "id": "72baf5b6-1fc1-4cb1-90fb-c4abeaaa888f",
+    "user_id": "c974a898-f753-434d-9555-ad1ddf62c47e",
+    "name": "Annual Vacation Fund",
+    "target_amount": 35000.0,
+    "current_amount": 35000.0,
+    "target_date": "2026-12-21",
+    "notes": "Goal achieved!",
+    "created_at": "2026-12-22T23:33:45.074858"
+  }
+]
